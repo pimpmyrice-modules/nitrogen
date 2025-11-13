@@ -5,5 +5,5 @@
 ## Set up
 
 ```bash
-pimp clone module pimp://nitrogen
+pimp clone module nitrogen
 ```
