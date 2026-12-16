@@ -5,4 +5,4 @@ os:
 on_events:
     theme_apply:
     -   action: shell
-        command: 'nitrogen {% set bgmodes = {"fill": "--set-zoom-fill", "fit": "--set-scaled"} %} {{bgmodes[wallpaper.mode]}} {{wallpaper.path}}'
+        command: nitrogen --save {{ "--set-scaled" if wallpaper.mode == "fit" else "--set-zoom-fill" }} "{{ wallpaper.path }}"
